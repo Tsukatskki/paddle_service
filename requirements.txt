@@ -1,0 +1,16 @@
+# Core dependencies
+paddleocr>=3.0.0
+paddlepaddle-gpu
+
+# Web framework
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+python-multipart==0.0.12
+
+# File handling
+aiofiles==24.1.0
+Pillow>=10.0.0
+
+# Additional utilities
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
